@@ -68,7 +68,18 @@ export default function ProjectArchiveSection({
             {OWNER_PROFILE.contacts.map((c) => (
               <div key={c.label} className="flex items-center justify-between gap-3 text-xs">
                 <span className="font-mono text-space-muted">{c.label}</span>
-                <span className="font-mono text-space-text">{c.value}</span>
+                {c.href ? (
+                  <a
+                    href={c.href}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="font-mono text-space-cyan underline-offset-4 hover:underline"
+                  >
+                    {c.value}
+                  </a>
+                ) : (
+                  <span className="font-mono text-space-text">{c.value}</span>
+                )}
               </div>
             ))}
           </div>

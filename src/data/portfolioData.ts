@@ -30,7 +30,7 @@ export interface StoryChapter {
 }
 
 export const OWNER_PROFILE = {
-  name: '[NAMA LENGKAP]',
+  name: 'Muhammad Rio Rizqiansyah',
   headline: 'Mahasiswa Sistem Telekomunikasi, Network Engineer & AI Developer',
   introPlain:
     'Saya merancang sistem yang menjaga jaringan tetap terhubung, membantu AI mencari jawaban yang akurat, dan mengubah data mentah menjadi web yang mudah dipakai.',
@@ -41,7 +41,7 @@ export const OWNER_PROFILE = {
   ],
   contacts: [
     { label: 'Email', value: '[EMAIL PLACEHOLDER]', href: null },
-    { label: 'GitHub', value: '[GITHUB PLACEHOLDER]', href: null },
+    { label: 'GitHub', value: 'github.com/rioart12', href: 'https://github.com/rioart12' },
     { label: 'LinkedIn', value: '[LINKEDIN PLACEHOLDER]', href: null },
   ] as PortfolioContact[],
 }
