@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color-scheme: dark;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #070b12;
+    color: #f1f5f9;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #fbbf24;
+    outline-offset: 2px;
+  }
+}
+
+/* Single deliberate glass surface for HUD / story panels over the 3D canvas (antislop R-10) */
+.obsidian-surface {
+  background-color: rgba(15, 21, 34, 0.86);
+  border: 1px solid #68778d;
+}
+
+@supports (backdrop-filter: blur(12px)) {
+  .obsidian-surface-blur {
+    background-color: rgba(15, 21, 34, 0.78);
+    backdrop-filter: blur(12px);
+    border: 1px solid #68778d;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
